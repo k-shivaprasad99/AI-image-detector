@@ -1,0 +1,9 @@
+tensorflow==2.15.0
+gradio==4.29.0
+huggingface-hub==0.19.3
+opencv-python
+Pillow
+matplotlib
+scikit-learn
+pandas
+numpy
